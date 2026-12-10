@@ -4,5 +4,5 @@ go 1.27.1
 
 require (
 	github.com/zeebo/xxh3 v1.2.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
